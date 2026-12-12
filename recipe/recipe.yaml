@@ -2,7 +2,7 @@
 schema_version: 1
 
 context:
-  version: "0.7.12"
+  version: "0.7.13"
   python_min: "3.11"
 
 package:
@@ -11,7 +11,7 @@ package:
 
 source:
   url: https://pypi.org/packages/source/r/rigetti-quax/rigetti_quax-${{ version }}.tar.gz
-  sha256: 28f2349e629076930c06e8976b8c45d99e8182fea2c636bc8a0caccb8f73bca1
+  sha256: 0b86cae4a4547d4faac2d203a76bca760c20a222caceaf94926bc419e81873bc
 
 build:
   number: 0
